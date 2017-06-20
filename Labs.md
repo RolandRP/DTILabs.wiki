@@ -1,0 +1,1 @@
+The labs page is generated from 4 different unique jekyll builds. The background picture and the color of the labs can be changed from the css and the name and content information from the _labs folder files. The files are numbered in order of rendering by the liquid engine, so i would not recommend changing it. 
